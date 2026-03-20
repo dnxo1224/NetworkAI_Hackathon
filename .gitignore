@@ -1,0 +1,43 @@
+# === Python ===
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+*.egg
+dist/
+build/
+
+# === Data Files ===
+*.pkl
+*.csv
+*.h5
+*.hdf5
+
+# === Model Weights & Checkpoints ===
+*.pth
+*.ckpt
+*.pt
+
+# === Jupyter Notebook ===
+.ipynb_checkpoints/
+
+# === PyTorch Lightning ===
+lightning_logs/
+
+# === IDE ===
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# === OS ===
+.DS_Store
+Thumbs.db
+
+# === Git LFS ===
+.gitattributes
+
+# === Misc ===
+*.log
+*.tmp
